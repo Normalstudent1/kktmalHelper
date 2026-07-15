@@ -69,7 +69,7 @@ python3 main.py
 - 프로젝트명: kktmalHelper
 - 개발 언어: Python
 - 작성자: 해당 저장소 관리자가 작성
-- 연락처: calvingunhee0907@gmail.com 
+- 연락처: calvin0907@gm.gist.ac.kr
 
 ## 6. 버그 및 디버그
 
